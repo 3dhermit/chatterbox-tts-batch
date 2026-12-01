@@ -1,0 +1,9 @@
+out/
+tts-script.txt
+.tts-wf-*.json
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db

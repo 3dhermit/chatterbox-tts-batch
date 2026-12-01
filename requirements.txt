@@ -1,0 +1,3 @@
+# Driver only. The TTS model runs inside ComfyUI, not in this venv.
+# Python 3.10+ on the machine that talks to ComfyUI.
+comfy-cli>=1.0.0

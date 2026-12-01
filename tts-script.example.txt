@@ -1,0 +1,15 @@
+Voice-clone script (edit this)
+================================
+Each --- header --- block is one MP3. Do not rename the header style.
+Copy this file to tts-script.txt, then:  python generate_tts.py
+
+--- intro_01 ---
+Trigger is select or next.
+Squeeze to pick up a part.
+Hold both grips to start over.
+
+--- demo.hello_01 ---
+Hello. This is a short test of the cloned voice.
+
+--- demo.slow_01 ---
+Speak clearly, with a pause after each sentence. That is all.
